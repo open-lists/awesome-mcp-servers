@@ -1,0 +1,13 @@
+{
+  "name": "Social Fetch MCP",
+  "url": "https://www.socialfetch.dev",
+  "repository": "https://github.com/social-freak-ltd/socialfetch-mcp",
+  "description": "MCP server that lets AI agents look up public profiles, posts, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn.",
+  "kind": "mcp_server",
+  "section": "browser-web",
+  "tags": ["ai", "json", "rest", "oauth"],
+  "license": "MIT",
+  "platforms": ["web"],
+  "mcpEndpoint": "https://api.socialfetch.dev/mcp",
+  "mcpRelation": "official"
+}
