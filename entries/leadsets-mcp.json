@@ -1,0 +1,21 @@
+{
+  "name": "Leadsets MCP",
+  "url": "https://www.leadsets.ai/docs/mcp",
+  "repository": "https://github.com/leadsets/leadsets-mcp",
+  "description": "Hosted remote MCP server for B2B people and company search, contact and company enrichment, email verification and website scraping.",
+  "kind": "mcp_server",
+  "section": "browser-web",
+  "tags": [
+    "b2b-data",
+    "lead-generation",
+    "data-enrichment",
+    "email-verification",
+    "search"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web"
+  ],
+  "mcpEndpoint": "https://mcp.leadsets.ai",
+  "mcpRelation": "official"
+}
