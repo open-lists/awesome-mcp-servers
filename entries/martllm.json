@@ -1,0 +1,19 @@
+{
+  "name": "MartLLM",
+  "url": "https://martllm.com/",
+  "repository": "https://github.com/AL-Global-Org/martllm",
+  "description": "Hosted MCP server that lists and prices image, video, music and speech models and returns each result within a per-call dollar ceiling.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "media",
+    "images",
+    "video",
+    "api",
+    "typescript",
+    "hosted"
+  ],
+  "license": "MIT",
+  "mcpEndpoint": "https://api.martllm.com/mcp",
+  "mcpRelation": "official"
+}
