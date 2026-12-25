@@ -1,0 +1,21 @@
+{
+  "name": "TxGuard",
+  "url": "https://txguard.aiutino-sfida.workers.dev/",
+  "repository": "https://github.com/idioma/txguard",
+  "description": "Pre-sign security checks for AI agents that simulate transactions, test tokens for honeypots and inspect signatures before signing.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "security",
+    "ethereum",
+    "solana",
+    "x402"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ],
+  "mcpEndpoint": "https://txguard.aiutino-sfida.workers.dev/mcp",
+  "mcpRelation": "official"
+}
