@@ -1,0 +1,18 @@
+{
+  "name": "MartLLM",
+  "url": "https://martllm.com/docs/mcp",
+  "repository": "https://github.com/AL-Global-Org/martllm-mcp-local",
+  "description": "Lists and prices MartLLM image, video, music and audio models and runs one generation inside a quoted dollar ceiling.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "images",
+    "video",
+    "audio",
+    "mcp"
+  ],
+  "license": "MIT",
+  "mcpPackage": "npx github:AL-Global-Org/martllm-mcp-local",
+  "mcpEndpoint": "https://api.martllm.com/mcp",
+  "mcpRelation": "official"
+}
