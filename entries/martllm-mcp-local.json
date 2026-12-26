@@ -1,0 +1,16 @@
+{
+  "name": "MartLLM",
+  "url": "https://martllm.com/docs/mcp",
+  "repository": "https://github.com/AL-Global-Org/martllm-mcp-local",
+  "description": "Local MCP server that lists media models, requests price quotes and submits image, video, music and speech jobs to the paid MartLLM API.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "images",
+    "video",
+    "audio"
+  ],
+  "license": "MIT",
+  "mcpPackage": "npx github:AL-Global-Org/martllm-mcp-local",
+  "mcpRelation": "official"
+}
