@@ -31,6 +31,11 @@
       "description": "Web analytics, metrics, dashboards and alerts."
     },
     {
+      "id": "finance-market-data",
+      "title": "Finance and market data",
+      "description": "Read-only access to market prices, exchange rates, company financials and regulatory filings."
+    },
+    {
       "id": "productivity-communication",
       "title": "Productivity and communication",
       "description": "Notes, tasks and customer support."
