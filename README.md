@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-34-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-35-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -13,6 +13,7 @@ Servers that implement the Model Context Protocol, have a public source reposito
 - [Browser and web](#browser-and-web)
 - [Files and documents](#files-and-documents)
 - [Analytics and monitoring](#analytics-and-monitoring)
+- [Finance and market data](#finance-and-market-data)
 - [Productivity and communication](#productivity-and-communication)
 - [Cloud and infrastructure](#cloud-and-infrastructure)
 - [Payments and content](#payments-and-content)
@@ -60,6 +61,12 @@ Web analytics, metrics, dashboards and alerts.
 - [Rybbit MCP](https://katalog.nks-hub.cz/en/entries/rybbit-mcp) - Lets MCP clients query Rybbit Analytics for traffic statistics, sessions, users, errors, funnels, goals and performance metrics. · [web](https://nks-hub.cz/reference/repo-rybbit-mcp) · [repo](https://github.com/nks-hub/rybbit-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/rybbit-mcp?style=flat)
 - [VictoriaMetrics MCP Server](https://katalog.nks-hub.cz/en/entries/victoriametrics-mcp-server) - Read-only access to a VictoriaMetrics instance for querying metrics, exploring labels and cardinality, and testing alerting and recording rules. · [repo](https://github.com/VictoriaMetrics/mcp-victoriametrics) ![stars](https://img.shields.io/github/stars/VictoriaMetrics/mcp-victoriametrics?style=flat)
 - [Zabbix MCP](https://katalog.nks-hub.cz/en/entries/zabbix-mcp) - Lets AI assistants query Zabbix hosts, problems, triggers, items and metric history, and acknowledge events. · [web](https://nks-hub.cz/reference/repo-zabbix-mcp) · [repo](https://github.com/nks-hub/zabbix-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/zabbix-mcp?style=flat)
+
+## Finance and market data
+
+Read-only access to market prices, exchange rates, company financials and regulatory filings.
+
+- [aikstockdata](https://katalog.nks-hub.cz/en/entries/aikstockdata) - Read-only remote MCP server that gives AI agents Korean stock data: settled closing prices, DART filings with receipt times and earnings for KOSPI, KOSDAQ and KONEX stocks. · [web](https://aikstockdata.com/en/mcp) · [repo](https://github.com/na77tech-creator/aikstockdata) ![stars](https://img.shields.io/github/stars/na77tech-creator/aikstockdata?style=flat)
 
 ## Productivity and communication
 

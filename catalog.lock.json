@@ -3,6 +3,10 @@
     "id": 206,
     "url": "https://katalog.nks-hub.cz/en/entries/agentschat"
   },
+  "aikstockdata": {
+    "id": 242,
+    "url": "https://katalog.nks-hub.cz/en/entries/aikstockdata"
+  },
   "aws-mcp-servers": {
     "id": 109,
     "url": "https://katalog.nks-hub.cz/en/entries/open-source-mcp-servers-for-aws"
