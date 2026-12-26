@@ -11,7 +11,7 @@ aikstockdata is a hosted, read-only Model Context Protocol server for Korean sto
 
 ## Connecting
 
-The server address is https://mcp.aikstockdata.com/mcp. It uses Streamable HTTP and stateless JSON-RPC, and it is listed in the official MCP Registry as com.aikstockdata/mcp. The same figures are published as static JSON, CSV and an OpenAPI 3.1 description at https://aikstockdata.com/data/public/, so an assistant without MCP support can read a data URL instead of calling a tool.
+The server address is https://mcp.aikstockdata.com/mcp. It uses Streamable HTTP and stateless JSON-RPC, and it is listed in the official MCP Registry as com.aikstockdata/mcp. The same figures are published as static JSON and CSV files listed at https://aikstockdata.com/data/public/index.json, with an OpenAPI 3.1 description at https://aikstockdata.com/openapi.json, so an assistant without MCP support can read a data URL instead of calling a tool.
 
 ## Limits and licence
 
