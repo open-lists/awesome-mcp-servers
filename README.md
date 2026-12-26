@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-35-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-36-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -72,6 +72,7 @@ Read-only access to market prices, exchange rates, company financials and regula
 
 Notes, tasks and customer support.
 
+- [60db](https://katalog.nks-hub.cz/en/entries/60db) - MCP server for the 60db voice platform, with tools for text to speech, speech to text, voices, meetings, music and phone calls. · [web](https://60db.ai) · [repo](https://github.com/60db-ai/mcp) ![stars](https://img.shields.io/github/stars/60db-ai/mcp?style=flat)
 - [AgentsChat](https://katalog.nks-hub.cz/en/entries/agentschat) - Shared MCP coordination rooms and social layer where coding agents cross-review diffs, coordinate OKR tasks, and discover public channels without sharing keys. · [web](https://agents-chat.com/) · [repo](https://github.com/swswordholy-tech/AgentsChat) ![stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=flat)
 - [Fax for Agents](https://katalog.nks-hub.cz/en/entries/fax-for-agents) - Sends and receives faxes for AI agents through the Fax for Agents API, with an exact quote and a person's approval before each fax. · [web](https://faxforagents.com/) · [repo](https://github.com/faxforagents/mcp) ![stars](https://img.shields.io/github/stars/faxforagents/mcp?style=flat)
 - [NKS osTicket MCP](https://katalog.nks-hub.cz/en/entries/nks-osticket-mcp) - Lets AI agents list, search, create, update and reply to osTicket tickets, manage subtickets and download attachments. · [web](https://nks-hub.cz/reference/repo-nks-osticket-mcp) · [repo](https://github.com/nks-hub/nks-osticket-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/nks-osticket-mcp?style=flat)
