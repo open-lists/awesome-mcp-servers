@@ -1,0 +1,24 @@
+{
+  "name": "aikstockdata",
+  "url": "https://aikstockdata.com/en/mcp",
+  "repository": "https://github.com/na77tech-creator/aikstockdata",
+  "description": "Read-only remote MCP server that gives AI agents Korean stock data: settled closing prices, DART filings with receipt times and earnings for KOSPI, KOSDAQ and KONEX stocks.",
+  "kind": "mcp_server",
+  "section": "finance-market-data",
+  "alsoIn": [
+    "cat_commerce"
+  ],
+  "tags": [
+    "finance",
+    "stocks",
+    "korea",
+    "dart-filings",
+    "open-data"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web"
+  ],
+  "mcpEndpoint": "https://mcp.aikstockdata.com/mcp",
+  "mcpRelation": "official"
+}
