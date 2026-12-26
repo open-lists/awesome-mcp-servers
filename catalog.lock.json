@@ -67,6 +67,10 @@
     "id": 119,
     "url": "https://katalog.nks-hub.cz/en/entries/markitdown-mcp"
   },
+  "martllm-mcp-local": {
+    "id": 241,
+    "url": "https://katalog.nks-hub.cz/en/entries/martllm"
+  },
   "mcp-toolbox-for-databases": {
     "id": 120,
     "url": "https://katalog.nks-hub.cz/en/entries/mcp-toolbox-for-databases"
