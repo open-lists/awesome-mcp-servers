@@ -1,0 +1,19 @@
+{
+  "name": "60db",
+  "url": "https://60db.ai",
+  "repository": "https://github.com/60db-ai/mcp",
+  "description": "MCP server for the 60db voice platform, with tools for text to speech, speech to text, voices, meetings, music and phone calls.",
+  "kind": "mcp_server",
+  "section": "productivity-communication",
+  "tags": [
+    "audio",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web"
+  ],
+  "mcpEndpoint": "https://mcp.60db.ai/mcp",
+  "mcpRelation": "official"
+}
