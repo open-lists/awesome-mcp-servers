@@ -1,0 +1,16 @@
+{
+  "name": "PinnFeed",
+  "url": "https://pinnfeed.io",
+  "repository": "https://github.com/pinnfeed/pinnfeed-mcp",
+  "description": "Hosted MCP server that gives AI assistants live and prematch Pinnacle odds, no-vig fair odds, drop alerts and closing odds.",
+  "kind": "mcp_server",
+  "section": "finance-market-data",
+  "tags": [
+    "sports",
+    "odds",
+    "finance"
+  ],
+  "license": "MIT",
+  "mcpEndpoint": "https://pinnfeed.io/mcp",
+  "mcpRelation": "official"
+}
