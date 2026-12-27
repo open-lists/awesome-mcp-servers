@@ -1,0 +1,21 @@
+{
+  "name": "SwapRail",
+  "url": "https://swaprail.aiutino-sfida.workers.dev/",
+  "repository": "https://github.com/idioma/swaprail",
+  "description": "Non-custodial DEX swap router for AI agents that returns quotes and unsigned swap transactions on 10 EVM chains, with a 0.15% fee included on 8 of them.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "defi",
+    "ethereum",
+    "cryptocurrency",
+    "x402"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "self-hosted"
+  ],
+  "mcpEndpoint": "https://swaprail.aiutino-sfida.workers.dev/mcp",
+  "mcpRelation": "official"
+}
