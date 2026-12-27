@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-36-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-37-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -97,6 +97,7 @@ Payments and content management systems.
 - [MartLLM](https://katalog.nks-hub.cz/en/entries/martllm) - Local MCP server that lists media models, requests price quotes and submits image, video, music and speech jobs to the paid MartLLM API. · [web](https://martllm.com/docs/mcp) · [repo](https://github.com/AL-Global-Org/martllm-mcp-local) ![stars](https://img.shields.io/github/stars/AL-Global-Org/martllm-mcp-local?style=flat)
 - [NKS-Web MCP](https://katalog.nks-hub.cz/en/entries/nks-web-mcp) - Lets AI assistants manage pages, articles, news, users, redirects and analytics in the NKS-Web CMS across tenants. · [web](https://nks-hub.cz/reference/repo-nksweb-mcp) · [repo](https://github.com/nks-hub/nksweb-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/nksweb-mcp?style=flat)
 - [Stripe MCP Server](https://katalog.nks-hub.cz/en/entries/stripe-mcp-server) - Lets AI agents call the Stripe API to manage customers, products, invoices, payment links and subscriptions and to search Stripe documentation. · [web](https://docs.stripe.com/mcp) · [repo](https://github.com/stripe/ai) ![stars](https://img.shields.io/github/stars/stripe/ai?style=flat)
+- [SwapRail](https://katalog.nks-hub.cz/en/entries/swaprail) - Non-custodial DEX swap router for AI agents that returns quotes and unsigned swap transactions on 10 EVM chains, with a 0.15% fee included on 8 of them. · [web](https://swaprail.aiutino-sfida.workers.dev/) · [repo](https://github.com/idioma/swaprail) ![stars](https://img.shields.io/github/stars/idioma/swaprail?style=flat)
 - [TxGuard](https://katalog.nks-hub.cz/en/entries/txguard) - Pre-sign security checks for AI agents that simulate transactions, test tokens for honeypots and inspect signatures before signing. · [web](https://txguard.aiutino-sfida.workers.dev/) · [repo](https://github.com/idioma/txguard) ![stars](https://img.shields.io/github/stars/idioma/txguard?style=flat)
 
 ## Contributing
