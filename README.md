@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-37-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-38-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -58,6 +58,7 @@ Read and convert local files and office documents.
 Web analytics, metrics, dashboards and alerts.
 
 - [Grafana MCP server](https://katalog.nks-hub.cz/en/entries/grafana-mcp-server) - Gives AI assistants access to a Grafana instance: search dashboards, query Prometheus and Loki datasources, and work with alerts and incidents. · [repo](https://github.com/grafana/mcp-grafana) ![stars](https://img.shields.io/github/stars/grafana/mcp-grafana?style=flat)
+- [NeoMundi Measurement MCP](https://katalog.nks-hub.cz/en/entries/neomundi-measurement-mcp) - Measures chatbot answers and reports signals and their sources through a hosted MCP server restricted to pre-authorised pilots with written acceptance. · [web](https://neomundi.io/) · [repo](https://github.com/neomundi-io/neomundi-measurement-mcp) ![stars](https://img.shields.io/github/stars/neomundi-io/neomundi-measurement-mcp?style=flat)
 - [Rybbit MCP](https://katalog.nks-hub.cz/en/entries/rybbit-mcp) - Lets MCP clients query Rybbit Analytics for traffic statistics, sessions, users, errors, funnels, goals and performance metrics. · [web](https://nks-hub.cz/reference/repo-rybbit-mcp) · [repo](https://github.com/nks-hub/rybbit-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/rybbit-mcp?style=flat)
 - [VictoriaMetrics MCP Server](https://katalog.nks-hub.cz/en/entries/victoriametrics-mcp-server) - Read-only access to a VictoriaMetrics instance for querying metrics, exploring labels and cardinality, and testing alerting and recording rules. · [repo](https://github.com/VictoriaMetrics/mcp-victoriametrics) ![stars](https://img.shields.io/github/stars/VictoriaMetrics/mcp-victoriametrics?style=flat)
 - [Zabbix MCP](https://katalog.nks-hub.cz/en/entries/zabbix-mcp) - Lets AI assistants query Zabbix hosts, problems, triggers, items and metric history, and acknowledge events. · [web](https://nks-hub.cz/reference/repo-zabbix-mcp) · [repo](https://github.com/nks-hub/zabbix-mcp) ![stars](https://img.shields.io/github/stars/nks-hub/zabbix-mcp?style=flat)
