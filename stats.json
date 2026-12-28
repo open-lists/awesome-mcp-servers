@@ -1,10 +1,18 @@
 {
+  "60db": {
+    "stars": 0,
+    "archived": false
+  },
   "agentschat": {
     "stars": 2,
     "archived": false
   },
+  "aikstockdata": {
+    "stars": 6,
+    "archived": false
+  },
   "aws-mcp-servers": {
-    "stars": 10063,
+    "stars": 10077,
     "archived": false
   },
   "axivault-mcp-toolkit": {
@@ -12,31 +20,31 @@
     "archived": false
   },
   "azure-devops-mcp-server": {
-    "stars": 2123,
+    "stars": 2126,
     "archived": false
   },
   "azure-mcp-server": {
-    "stars": 3954,
+    "stars": 3961,
     "archived": false
   },
   "chrome-devtools-mcp": {
-    "stars": 64646,
+    "stars": 64892,
     "archived": false
   },
   "clickhouse-loom": {
-    "stars": 398,
+    "stars": 406,
     "archived": false
   },
   "cloudflare-mcp-server": {
-    "stars": 1306,
+    "stars": 1324,
     "archived": false
   },
   "context7": {
-    "stars": 66926,
+    "stars": 67062,
     "archived": false
   },
   "docling-mcp": {
-    "stars": 824,
+    "stars": 826,
     "archived": false
   },
   "fax-for-agents": {
@@ -44,15 +52,15 @@
     "archived": false
   },
   "firecrawl-mcp-server": {
-    "stars": 8135,
+    "stars": 8157,
     "archived": false
   },
   "github-mcp-server": {
-    "stars": 35531,
+    "stars": 35610,
     "archived": false
   },
   "grafana-mcp-server": {
-    "stars": 3821,
+    "stars": 3822,
     "archived": false
   },
   "kleap": {
@@ -64,15 +72,23 @@
     "archived": false
   },
   "markitdown-mcp": {
-    "stars": 204290,
+    "stars": 205003,
+    "archived": false
+  },
+  "martllm-mcp-local": {
+    "stars": 0,
     "archived": false
   },
   "mcp-toolbox-for-databases": {
-    "stars": 17358,
+    "stars": 17375,
     "archived": false
   },
   "mongodb-mcp-server": {
     "stars": 1176,
+    "archived": false
+  },
+  "neomundi-measurement-mcp": {
+    "stars": 0,
     "archived": false
   },
   "neon-mcp-server": {
@@ -88,15 +104,15 @@
     "archived": false
   },
   "notion-mcp-server": {
-    "stars": 4758,
+    "stars": 4761,
     "archived": false
   },
   "playwright-mcp": {
-    "stars": 41439,
+    "stars": 41586,
     "archived": false
   },
   "redis-mcp-server": {
-    "stars": 653,
+    "stars": 654,
     "archived": false
   },
   "rybbit-mcp": {
@@ -104,19 +120,27 @@
     "archived": false
   },
   "stripe-mcp-server": {
-    "stars": 2164,
+    "stars": 2176,
     "archived": false
   },
   "supabase-mcp-server": {
-    "stars": 3072,
+    "stars": 3076,
+    "archived": false
+  },
+  "swaprail": {
+    "stars": 0,
     "archived": false
   },
   "terraform-mcp-server": {
-    "stars": 1576,
+    "stars": 1578,
     "archived": false
   },
   "todoist-mcp-server": {
     "stars": 570,
+    "archived": false
+  },
+  "txguard": {
+    "stars": 0,
     "archived": false
   },
   "victoriametrics-mcp-server": {
