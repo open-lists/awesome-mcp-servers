@@ -1,0 +1,17 @@
+{
+  "name": "Keenable MCP",
+  "url": "https://docs.keenable.ai/mcp-server",
+  "repository": "https://github.com/keenableai/keenable-mcp",
+  "description": "Hosted MCP server that gives AI clients web search with ranked results and page fetch as clean markdown.",
+  "kind": "mcp_server",
+  "section": "browser-web",
+  "tags": [
+    "search",
+    "web-scraping",
+    "markdown"
+  ],
+  "license": "MIT",
+  "mcpEndpoint": "https://api.keenable.ai/mcp",
+  "mcpPackage": "npx @keenable/mcp",
+  "mcpRelation": "official"
+}
