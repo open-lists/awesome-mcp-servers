@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-38-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-39-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -93,6 +93,7 @@ Cloud provider APIs and infrastructure as code.
 
 Payments and content management systems.
 
+- [ArchLang](https://archlang.uk) - MCP server that compiles plain-text floor plans to dimensioned SVG drawings and checks room areas, reachability and clearances. · [catalog](https://katalog.nks-hub.cz/en/entries/archlang) · [web](https://archlang.uk) · [repo](https://github.com/ChanMeng666/archlang) ![stars](https://img.shields.io/github/stars/ChanMeng666/archlang?style=flat)
 - [Kleap](https://kleap.co/mcp) - MCP server that builds a live website or app from a plain-language description, then hosts it, with tools to edit, publish and check the result. · [catalog](https://katalog.nks-hub.cz/en/entries/kleap) · [web](https://kleap.co/mcp) · [repo](https://github.com/kleaphq/cli) ![stars](https://img.shields.io/github/stars/kleaphq/cli?style=flat)
 - [Magic Hour](https://magichour.ai/mcp) - OpenAPI-backed MCP server for generating and editing video, images, and audio through the Magic Hour API. · [catalog](https://katalog.nks-hub.cz/en/entries/magic-hour) · [web](https://magichour.ai/mcp) · [repo](https://github.com/magichourhq/magic-hour-mcp) ![stars](https://img.shields.io/github/stars/magichourhq/magic-hour-mcp?style=flat)
 - [MartLLM](https://martllm.com/docs/mcp) - Local MCP server that lists media models, requests price quotes and submits image, video, music and speech jobs to the paid MartLLM API. · [catalog](https://katalog.nks-hub.cz/en/entries/martllm) · [web](https://martllm.com/docs/mcp) · [repo](https://github.com/AL-Global-Org/martllm-mcp-local) ![stars](https://img.shields.io/github/stars/AL-Global-Org/martllm-mcp-local?style=flat)
