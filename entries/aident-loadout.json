@@ -1,0 +1,13 @@
+{
+  "name": "Aident Loadout",
+  "url": "https://aident.ai/",
+  "repository": "https://github.com/Aident-AI/aident-skill",
+  "description": "Remote MCP server that connects Codex, Claude Code, Cursor, ChatGPT and other MCP clients to connected apps and 400+ Skills.",
+  "kind": "mcp_server",
+  "section": "productivity-communication",
+  "tags": ["ai", "integration", "automation", "oauth"],
+  "license": "MIT",
+  "platforms": ["web"],
+  "mcpEndpoint": "https://loadout.aident.ai/mcp",
+  "mcpRelation": "official"
+}
