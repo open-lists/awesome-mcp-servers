@@ -1,0 +1,13 @@
+{
+  "name": "ArchLang",
+  "url": "https://archlang.uk",
+  "repository": "https://github.com/ChanMeng666/archlang",
+  "description": "MCP server that compiles plain-text floor plans to dimensioned SVG drawings and checks room areas, reachability and clearances.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": ["architecture", "floor-plans", "design"],
+  "license": "MIT",
+  "mcpEndpoint": "https://mcp.archlang.uk/mcp",
+  "mcpPackage": "npx @chanmeng666/archlang-mcp",
+  "mcpRelation": "official"
+}
