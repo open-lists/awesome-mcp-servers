@@ -1,0 +1,21 @@
+{
+  "name": "Shuka Price",
+  "url": "https://shukaplanet.com/developers/mcp/",
+  "repository": "https://github.com/xwdeshenghuo/shuka-price",
+  "description": "MCP server that compares AI subscription prices across Chinese market samples with sources.",
+  "kind": "mcp_server",
+  "section": "finance-market-data",
+  "tags": [
+    "mcp",
+    "finance",
+    "price-comparison"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web",
+    "cli",
+    "self-hosted"
+  ],
+  "mcpEndpoint": "https://shukaplanet.com/mcp",
+  "mcpRelation": "official"
+}
