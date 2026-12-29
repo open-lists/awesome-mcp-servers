@@ -1,0 +1,20 @@
+{
+  "name": "NENE Video",
+  "url": "https://nene.video/can-claude-make-videos",
+  "repository": "https://github.com/tengbot/claude-motion-mcp",
+  "description": "Zero-auth, read-only hosted MCP server for planning 60fps AI motion graphics storyboards, generating self-contained HTML/CSS/JS animation snippets, rendering free preview keyframes (3/hr per IP), listing templates, and parsing VIDEO.md shotlists.",
+  "kind": "mcp_server",
+  "section": "art-and-culture",
+  "tags": [
+    "video",
+    "motion-graphics",
+    "html",
+    "creative"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web"
+  ],
+  "mcpEndpoint": "https://mcp.nene.video/mcp",
+  "mcpRelation": "official"
+}
